@@ -4,7 +4,9 @@ Welcome to the jChecker-Engine wiki!
 
 This files should be used for test.
 
-./lib -i .\test.zip -j .\policy.json -o .  
+```
+./lib -i .\test.zip -j .\policy.json -o . 
+``` 
 
 Expected output:
 ```Compile state : 127
