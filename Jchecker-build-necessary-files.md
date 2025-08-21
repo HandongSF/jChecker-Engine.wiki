@@ -6,7 +6,7 @@ Welcome to the jChecker-Engine wiki!
 
 [test.zip](https://github.com/user-attachments/files/21908917/test.zip)
 
-This files should be used for test.
+These files should be used for test.
 
 ```
 ./lib -i .\test.zip -j .\policy.json -o . 
